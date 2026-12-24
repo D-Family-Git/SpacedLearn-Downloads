@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar-SA" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -8,7 +8,7 @@
 <meta property="og:locale" content="ar">
 <meta property="og:site_name" content="D-LEARN">
 <meta property="og:title" content="D-LEARN · تحميل التطبيق للأندرويد">
-<meta property="og:description" content="كلّ بطاقة بوقتها. راجع بطاقاتك حتى بدون إنترنت وزامن تقدّمك بين أجهزتك.">
+<meta property="og:description" content="كلّ بطاقة في وقتها. راجع بطاقاتك حتى بدون إنترنت وزامن تقدّمك بين أجهزتك.">
 <meta property="og:url" content="https://d-family-git.github.io/SpacedLearn-Downloads/">
 <meta property="og:image" content="https://d-family-git.github.io/SpacedLearn-Downloads/d-learn-share.jpg">
 <meta property="og:image:secure_url" content="https://d-family-git.github.io/SpacedLearn-Downloads/d-learn-share.jpg">
@@ -44,8 +44,8 @@ p{color:#385c4c;max-width:400px;font-size:19px;margin:0 0 28px}
 .meta{gap:11px;color:#416753;font:15px Arial;margin-top:22px}
 .meta span+span{border-left:1px solid #739a8585;padding-left:11px}
 .art{position:relative;display:grid;place-items:center;aspect-ratio:1;width:min(100%,435px);justify-self:center}
-.art:before{position:absolute;content:"";width:82%;aspect-ratio:1;border-radius:50%;background:linear-gradient(#ffdf80,#fff2bf);box-shadow:0 0 0 16px #fff3bb63,0 0 0 32px #fff3bb40,0 0 85px #ffdf754d}
-.art img{position:relative;width:87%;height:auto;transform:translateY(-2%)}
+.art:before{position:absolute;content:"";top:17%;width:77%;aspect-ratio:1;border-radius:50%;background:linear-gradient(#ffdf80,#fff2bf);box-shadow:0 0 0 16px #fff3bb63,0 0 0 32px #fff3bb40,0 0 85px #ffdf754d}
+.art img{position:absolute;top:4.96875%;width:77%;height:auto}
 .art svg{position:absolute;width:100%;overflow:visible}
 .land{position:absolute;bottom:0;left:0;width:100%;height:clamp(215px,39vh,39vw);z-index:-1;pointer-events:none}
 footer{justify-content:space-between;color:#f7ffe8;font-size:15px;padding:17px 0;gap:12px}
@@ -60,24 +60,48 @@ h2{margin:9px 0 5px;font-size:26px}p{margin:0 auto 17px;font-size:17px;max-width
 .download{width:min(100%,314px);font-size:18px;padding:13px 15px}
 footer{font-size:14px;text-align:center;padding:11px 0}footer b{display:none}
 .land{height:185px;width:160%;left:-30%}}
+.tools,.language button{display:flex;align-items:center;gap:10px}
+.tools{gap:26px}.language{position:relative;z-index:3}
+.language img{width:24px;height:16px;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px #134b3a19}
+.language button{font:600 15px/1.5 Arial;color:#124935;border:0;padding:11px 15px;border-radius:13px;background:transparent;cursor:pointer}
+#toggle{background:#ffffffbe;border:1px solid #13573e33;box-shadow:0 4px 12px #16402f08}
+#toggle[aria-expanded=true] svg{transform:rotate(180deg)}
+#choices{position:absolute;inset-inline-end:0;top:calc(100% + 8px);padding:6px;border-radius:17px;background:#fff;box-shadow:0 12px 35px #0f46262b;width:222px;max-width:85vw}
+#choices button{width:100%;margin:2px 0}
+#choices button[aria-current=true],#choices button:hover,#toggle:hover{background:#e5f6e8}
+.language button:focus-visible{outline:2px solid #146944}
+html[dir=ltr] h1{text-align:left}
+html[dir=ltr] h2{line-height:1.2;margin-bottom:14px}
+section{min-width:0}
+@media(max-width:980px){.status{display:none}.download{padding-inline:16px;font-size:17px}}
+@media(max-width:760px){html[dir=ltr] h1{text-align:center}.language button{font-size:14px;padding:9px 10px;gap:7px}header img{width:clamp(97px,32vw,132px)}.tools{gap:0}header{width:93%}html[dir=ltr] h2{font-size:23px;margin-bottom:8px}footer{line-height:1.45}}
 </style></head>
 <body><main>
-<header><img src="family.svg?v=2" alt="D-FAMILY" width="766" height="256"><span class="status">نسخة تجريبية</span></header>
+<header><img src="family.svg?v=2" alt="D-FAMILY" width="766" height="256"><div class="tools">
+<span class="status">نسخة تجريبية</span>
+<div class="language">
+<button id="toggle" type="button" aria-controls="choices" aria-expanded="false"><img src="sa.png" alt=""><span>العربية (السعودية)</span><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+<div id="choices" hidden>
+<button type="button" lang="ar-SA" dir="rtl"><img src="sa.png" alt="">العربية (السعودية)</button>
+<button type="button" lang="en-GB" dir="ltr"><img src="gb.png" alt="">English (UK)</button>
+<button type="button" lang="de-DE" dir="ltr"><img src="de.png" alt="">Deutsch</button>
+<button type="button" lang="pt-BR" dir="ltr"><img src="br.png" alt="">Português (Brasil)</button>
+</div></div></div></header>
 <article>
 <section>
 <h1 dir="ltr">D-<span>LEARN</span></h1>
-<h2>كلّ بطاقة بوقتها.</h2>
-<p>راجع بطاقاتك حتى لو انقطع الإنترنت. ولما يرجع، زامن تقدّمك وكمّل من جهازك الثاني.</p>
+<h2>كلّ بطاقة في وقتها.</h2>
+<p>راجع بطاقاتك دون إنترنت. وعند عودة الاتصال، زامن تقدّمك وتابع من جهازك الآخر.</p>
 <a class="download" href="https://github.com/D-Family-Git/SpacedLearn-Downloads/releases/latest/download/SpacedLearn.apk">تحميل التطبيق للأندرويد
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></svg></a>
 <div class="meta"><span dir="ltr">Android 7+</span><span dir="ltr">APK · 29 MiB</span><span dir="ltr">v1.0.0</span></div>
 </section>
-<div class="art"><img src="D-LEARN.svg" alt="شجرة D-LEARN" width="961" height="731">
+<div class="art"><img src="sun-tree.svg" alt="شجرة D-LEARN" width="960" height="630">
 <svg viewBox="0 0 440 440" fill="none" aria-hidden="true">
-<path id="cloud" d="M0 0 Q0-15 16-14C16-41 56-46 61-19Q87-25 91 0Z" fill="#fffef6" transform="translate(-10 123)"/>
-<use href="#cloud" transform="translate(330 189) scale(.8)"/>
+<path id="cloud" d="M0 0 Q0-15 16-14C16-41 56-46 61-19Q87-25 91 0Z" fill="#fffef6" transform="translate(-46 136)"/>
+<use href="#cloud" transform="translate(362 204) scale(.8)"/>
 <g stroke="#225944" stroke-width="3" stroke-linecap="round">
-<path d="M291 25q10-2 16 8 4-12 15-14M334 54q8-1 12 6 3-10 12-11M368 19q5 0 9 5 1-7 9-9"/>
+<path transform="translate(49 -1)" d="M291 25q10-2 16 8 4-12 15-14M334 54q8-1 12 6 3-10 12-11M368 19q5 0 9 5 1-7 9-9"/>
 </g></svg></div></article>
 <svg class="land" aria-hidden="true" viewBox="0 0 1440 340" preserveAspectRatio="none">
 <defs>
@@ -99,5 +123,49 @@ footer{font-size:14px;text-align:center;padding:11px 0}footer b{display:none}
 <path fill="#134b3a" d="M0 304 Q261 278 569 308T1043 299Q1270 267 1440 298V340H0Z"/>
 <use href="#flower" transform="translate(26 247) scale(1.00)"/><use href="#flower" transform="translate(82 262) scale(0.75)"/><use href="#flower" transform="translate(115 244) scale(1.25)"/><use href="#flower" transform="translate(143 267) scale(0.60)"/><use href="#flower" transform="translate(272 264) scale(0.95)"/><use href="#flower" transform="translate(304 257) scale(1.25)"/><use href="#flower" transform="translate(422 278) scale(0.75)"/><use href="#flower" transform="translate(1048 271) scale(0.70)"/><use href="#flower" transform="translate(1145 249) scale(1.20)"/><use href="#flower" transform="translate(1184 264) scale(0.81)"/><use href="#flower" transform="translate(1312 252) scale(1.25)"/><use href="#flower" transform="translate(1360 259) scale(0.75)"/><use href="#flower" transform="translate(1405 246) scale(0.90)"/>
 </svg>
-<footer><span>للدخول، استخدم الحساب التجريبي اللي أعطاك ياه الفريق.</span><b dir="ltr">D-FAMILY</b></footer>
-</main></body></html>
+<footer><span>سجّل الدخول بالحساب التجريبي الذي زوّدك به الفريق.</span><b dir="ltr">D-FAMILY</b></footer>
+</main><script>
+const toggle=document.querySelector('#toggle');
+const choices=document.querySelector('#choices');
+const options=[...choices.querySelectorAll('button')];
+const fields=['.status','h2','p','.download','footer span'];
+const labels={
+ 'ar-SA':fields.map(selector=>document.querySelector(selector).firstChild.textContent.trim()),
+ 'en-GB':['Beta','Each card at the right time.','Revise your flashcards offline. When you’re back online, sync your progress and pick up on another device.','Download for Android','Sign in with the test account provided by the team.'],
+ 'de-DE':['Testversion','Jede Karte zur richtigen Zeit.','Lerne auch offline mit deinen Karteikarten. Sobald du wieder online bist, synchronisiere deinen Fortschritt und lerne auf einem anderen Gerät weiter.','Für Android herunterladen','Melde dich mit dem Testkonto an, das du vom Team erhalten hast.'],
+ 'pt-BR':['Versão beta','Cada cartão na hora certa.','Revise seus cartões mesmo sem internet. Quando a conexão voltar, sincronize seu progresso e continue em outro dispositivo.','Baixar para Android','Entre com a conta de teste fornecida pela equipe.']
+};
+function apply(option){
+ const lang=option.lang;
+ document.documentElement.lang=lang;
+ document.documentElement.dir=option.dir;
+ toggle.querySelector('img').src=option.querySelector('img').src;
+ toggle.querySelector('span').textContent=option.textContent;
+ options.forEach(item=>item.setAttribute('aria-current',String(item===option)));
+ fields.forEach((selector,i)=>document.querySelector(selector).firstChild.textContent=labels[lang][i]);
+ document.title='D-LEARN · '+labels[lang][3];
+ document.querySelector('.art img').alt='D-LEARN';
+ try{localStorage.setItem('dlearn-lang',lang)}catch{}
+}
+function closeList(){choices.hidden=true;toggle.setAttribute('aria-expanded','false')}
+toggle.onclick=()=>{
+ if(!choices.hidden){closeList();return}
+ choices.hidden=false;
+ toggle.setAttribute('aria-expanded','true');
+ choices.querySelector('[aria-current=true]').focus({preventScroll:true});
+};
+options.forEach(option=>option.onclick=()=>{apply(option);closeList();toggle.focus({preventScroll:true})});
+document.addEventListener('click',e=>{if(!e.target.closest('.language'))closeList()});
+document.addEventListener('focusin',e=>{if(!e.target.closest('.language'))closeList()});
+choices.onkeydown=e=>{
+ if(e.key==='Escape'){closeList();toggle.focus()}
+ if(['ArrowDown','ArrowUp'].includes(e.key)){
+  e.preventDefault();
+  options[(options.indexOf(document.activeElement)+(e.key==='ArrowDown'?1:-1)+options.length)%options.length].focus();
+ }
+};
+let saved;
+try{saved=localStorage.getItem('dlearn-lang')}catch{}
+apply(options.find(item=>item.lang===saved)||options[0]);
+</script>
+</body></html>

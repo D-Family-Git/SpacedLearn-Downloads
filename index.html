@@ -1,37 +1,74 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SpacedLearn · تنزيل أندرويد</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpacedLearn · تحميل التطبيق للأندرويد</title>
+<meta name="description" content="حمّل نسخة SpacedLearn التجريبية لأندرويد، وراجع بطاقاتك حتى بدون إنترنت.">
+<meta name="theme-color" content="#1C1D1B">
+<link rel="icon" href="icon.png">
 <style>
-*{box-sizing:border-box}body{margin:0;color:#122e2b;background:radial-gradient(ellipse at 70% 20%,#e0f6dd,transparent 58%),#fbf8ed;font:17px/1.75 Tahoma,Arial,sans-serif;min-height:100svh;display:grid;place-items:center;padding:24px}
-main{width:min(930px,100%)}header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px}strong{font:bold 23px Arial;letter-spacing:-1px}strong span{color:#14785a}header small{border:1px solid #a9c5b6;padding:3px 14px;border-radius:20px;font-size:13px}
-article{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:55px 0}section{flex:1}svg{width:45%;height:auto}h1{font-size:clamp(35px,4.2vw,56px);line-height:1.45;margin:0 0 15px;letter-spacing:-1px}p,footer,small{color:#41615b}p{max-width:375px;margin:0 0 26px}a{display:inline-flex;align-items:center;gap:18px;padding:13px 28px;border-radius:15px;background:#104c40;color:white;text-decoration:none;font-weight:bold;box-shadow:0 6px 0 #092e27;transition:transform .2s}a:hover{transform:translateY(-3px)}a:focus-visible{outline:4px solid #e6a14b;outline-offset:6px}section small{display:block;margin-top:20px;font:14px Arial;text-align:right}footer{border-top:1px solid #acc1af;padding-top:16px}
-@media(max-width:680px){article{flex-direction:column-reverse;margin:20px 0 34px;gap:10px}svg{width:min(65%,255px)}section,section small{text-align:center}footer{justify-content:center}h1{font-size:34px}}
+*{box-sizing:border-box}
+body{margin:0;color:#f3f4f2;background:#1c1d1b;font:17px/1.8 Arial,sans-serif}
+main{width:min(1120px,89%);min-height:100svh;margin:auto;display:flex;flex-direction:column}
+header,footer,.status,.download,.meta{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding:24px 0}
+header{border-bottom:1px solid #ffffff21}
+header img{width:158px;height:auto}
+.status{font-size:15px;gap:11px}
+.status:before{content:"";width:8px;height:8px;border-radius:50%;background:#e0a43a;box-shadow:0 0 0 5px #e0a43a19}
+article{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;padding:56px 0}
+h1{font:bold clamp(52px,6.65vw,90px)/1.1 Georgia,serif;letter-spacing:-.055em;margin:0;text-align:right}
+em{color:#e0a43a}
+h2{font-size:clamp(28px,3vw,42px);line-height:1.55;margin:22px 0 8px}
+p{font-size:19px;color:#c1c6be;max-width:415px;margin:0 0 33px}
+.download{display:inline-flex;justify-content:center;gap:16px;background:#ffca32;color:#1c1d1b;padding:15px 30px;border-radius:16px;font:bold 20px/1.65 Arial,sans-serif;text-decoration:none;transition:background .2s,transform .2s}
+.download:hover{background:#ffdb75;transform:translateY(-3px)}
+a:focus-visible{outline:3px solid #00cfff;outline-offset:6px}
+.meta{gap:12px;color:#b2b5b0;font:15px Arial;margin-top:22px}
+.meta span+span{border-left:1px solid #ffffff40;padding-left:12px}
+.art{position:relative;display:grid;place-items:center;aspect-ratio:1;isolation:isolate;background:radial-gradient(circle,#e0a43a24,transparent 71%)}
+.sun{width:75%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff3ca 4%,#f8d484 60%,#e0a43a);box-shadow:0 0 55px #ffca3212}
+.sun img{width:82%;height:auto;transform:translateY(-4%)}
+.art>svg{position:absolute;width:100%;height:100%;overflow:visible}
+footer{border-top:1px solid #ffffff21;color:#b2b5b0;font-size:15px;gap:16px;flex-wrap:wrap}
+footer a{color:#f3f4f2;text-underline-offset:5px;text-decoration-color:#e0a43a}
+@media(max-width:750px){
+main{width:90%}header{padding:17px 0}header img{width:130px}
+article{display:flex;flex-direction:column-reverse;justify-content:center;gap:21px;padding:26px 0 32px}
+.art{width:min(63vw,275px)}section,h1{text-align:center}h1{font-size:clamp(39px,12vw,60px)}
+h2{margin:10px 0 4px;font-size:27px}p{font-size:17px;margin:0 auto 21px}
+.meta,footer{justify-content:center}footer{font-size:14px;gap:7px 22px;padding:18px 0;text-align:center}
+.download{width:min(100%,315px)}.status{font-size:13px}}
 </style>
+</head>
+<body>
 <main>
-<header><strong dir="ltr">Spaced<span>Learn</span></strong><small>نسخة تجريبية</small></header>
-<article><section>
-<h1>كلّ بطاقة بوقتها.</h1>
+<header><img src="family.svg" alt="D Family" width="840" height="256"><span class="status">نسخة تجريبية</span></header>
+<article>
+<section>
+<h1 dir="ltr">Spaced<em>Learn</em></h1>
+<h2>كلّ بطاقة بوقتها.</h2>
 <p>راجع بطاقاتك حتى لو انقطع الإنترنت. ولما يرجع، زامن تقدّمك وكمّل من جهازك الثاني.</p>
-<a href="https://github.com/D-Family-Git/SpacedLearn-Downloads/releases/latest/download/SpacedLearn.apk" download="SpacedLearn.apk">تحميل التطبيق للأندرويد <span aria-hidden="true">↓</span></a>
-<small dir="ltr">Android 7+ · APK · v1.0.0 · 29 MiB</small>
+<a class="download" href="https://github.com/D-Family-Git/SpacedLearn-Downloads/releases/latest/download/SpacedLearn.apk">تحميل التطبيق للأندرويد
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></svg></a>
+<div class="meta"><span dir="ltr">Android 7+</span><span dir="ltr">APK · 29 MiB</span><span dir="ltr">v1.0.0</span></div>
 </section>
-<svg viewBox="0 0 430 405" role="img" aria-label="نبتة تخرج من بطاقات مراجعة ملوّنة">
-<circle cx="212" cy="205" r="175" fill="#d0edcd"/>
-<ellipse cx="211" cy="359" rx="137" ry="15" fill="#afd2b6"/>
-<g stroke="#163e36" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-<rect x="106" y="106" width="211" height="227" rx="24" fill="#ffb57d" transform="rotate(-18 211 220)"/>
-<rect x="126" y="101" width="211" height="227" rx="24" fill="#fadb79" transform="rotate(13 231 214)"/>
-<rect x="107" y="129" width="211" height="222" rx="24" fill="#fffdf3"/>
-<path d="M142 303H279M142 320H231" stroke="#92b9a2" stroke-width="8"/>
-<path d="M214 242Q203 175 240 110" fill="none" stroke-width="7"/>
-<path d="M216 181Q144 185 144 116Q215 116 216 181" fill="#60bc81"/>
-<path d="M222 151Q226 82 305 80Q302 147 222 151" fill="#27936a"/>
-<path d="M173 223H253L242 273H184Z" fill="#ef9164"/>
-<rect x="165" y="212" width="96" height="19" rx="7" fill="#ffc496"/>
-<path d="M74 89V133M52 111H96M357 236V262M344 249H370" stroke-width="6"/>
-<circle cx="324" cy="45" r="9" fill="#f8ce59"/>
-</g></svg></article>
-<footer><span>الدخول بحساب تجريبي من فريق SpacedLearn.</span><span dir="ltr">D-Family</span></footer>
-</main></html>
+<div class="art">
+<div class="sun"><img src="SpacedLearn.png" alt="شجرة SpacedLearn" width="961" height="731"></div>
+<svg viewBox="0 0 500 500" fill="none" aria-hidden="true">
+<circle cx="250" cy="250" r="205" stroke="#e0a43a" stroke-opacity=".46"/>
+<circle cx="250" cy="250" r="234" stroke="#f3f4f2" stroke-opacity=".24" stroke-dasharray="2 9"/>
+<g fill="#e0a43a"><circle cx="127" cy="86" r="7"/><circle cx="414" cy="373" r="5"/>
+<path id="star" d="M0-26Q3-3 23 0Q3 3 0 26Q-3 3-23 0Q-3-3 0-26" transform="translate(417 87)"/></g>
+<use href="#star" transform="translate(-116 331) scale(.5)" fill="#f3f4f2"/>
+<use href="#star" transform="translate(-290 320) scale(.85)" fill="#ffca32"/>
+<circle cx="46" cy="206" r="10" fill="#1c1d1b" stroke="#f4d394" stroke-width="3"/>
+<circle cx="458" cy="270" r="14" fill="#d23f36" stroke="#1c1d1b" stroke-width="5"/>
+</svg>
+</div>
+</article>
+<footer><span>للدخول، استخدم الحساب التجريبي اللي أعطاك ياه الفريق.</span><a href="https://github.com/D-Family-Git/SpacedLearn-Downloads/releases/latest">تفاصيل الإصدار ↗</a></footer>
+</main>
+</body>
+</html>

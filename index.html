@@ -2,73 +2,86 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SpacedLearn · تحميل التطبيق للأندرويد</title>
-<meta name="description" content="حمّل نسخة SpacedLearn التجريبية لأندرويد، وراجع بطاقاتك حتى بدون إنترنت.">
-<meta name="theme-color" content="#1C1D1B">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D-LEARN · تحميل التطبيق للأندرويد</title>
+<meta name="description" content="حمّل نسخة D-LEARN التجريبية لأندرويد وراجع بطاقاتك حتى بدون إنترنت.">
+<meta name="theme-color" content="#e2f5e6">
 <link rel="icon" href="icon.png">
 <style>
 *{box-sizing:border-box}
-body{margin:0;color:#f3f4f2;background:#1c1d1b;font:17px/1.8 Arial,sans-serif}
-main{width:min(1120px,89%);min-height:100svh;margin:auto;display:flex;flex-direction:column}
-header,footer,.status,.download,.meta{display:flex;align-items:center}
-header,footer{justify-content:space-between;padding:24px 0}
-header{border-bottom:1px solid #ffffff21}
+body{margin:0;background:#134b3a;color:#063f30;font:17px/1.7 Arial,sans-serif}
+main{position:relative;isolation:isolate;overflow:hidden;min-height:100svh;display:flex;flex-direction:column;background:linear-gradient(#d8f3e7,#f9fbe6 68%,#fff4c2)}
+header,article,footer{width:min(1100px,88%);margin-inline:auto}
+header,.status,footer,.download,.meta{display:flex;align-items:center}
+header{justify-content:space-between;padding:28px 0}
 header img{width:158px;height:auto}
-.status{font-size:15px;gap:11px}
-.status:before{content:"";width:8px;height:8px;border-radius:50%;background:#e0a43a;box-shadow:0 0 0 5px #e0a43a19}
-article{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;padding:56px 0}
-h1{font:bold clamp(52px,6.65vw,90px)/1.1 Georgia,serif;letter-spacing:-.055em;margin:0;text-align:right}
-em{color:#e0a43a}
-h2{font-size:clamp(28px,3vw,42px);line-height:1.55;margin:22px 0 8px}
-p{font-size:19px;color:#c1c6be;max-width:415px;margin:0 0 33px}
-.download{display:inline-flex;justify-content:center;gap:16px;background:#ffca32;color:#1c1d1b;padding:15px 30px;border-radius:16px;font:bold 20px/1.65 Arial,sans-serif;text-decoration:none;transition:background .2s,transform .2s}
-.download:hover{background:#ffdb75;transform:translateY(-3px)}
-a:focus-visible{outline:3px solid #00cfff;outline-offset:6px}
-.meta{gap:12px;color:#b2b5b0;font:15px Arial;margin-top:22px}
-.meta span+span{border-left:1px solid #ffffff40;padding-left:12px}
-.art{position:relative;display:grid;place-items:center;aspect-ratio:1;isolation:isolate;background:radial-gradient(circle,#e0a43a24,transparent 71%)}
-.sun{width:75%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff3ca 4%,#f8d484 60%,#e0a43a);box-shadow:0 0 55px #ffca3212}
-.sun img{width:82%;height:auto;transform:translateY(-4%)}
-.art>svg{position:absolute;width:100%;height:100%;overflow:visible}
-footer{border-top:1px solid #ffffff21;color:#b2b5b0;font-size:15px;gap:16px;flex-wrap:wrap}
-footer a{color:#f3f4f2;text-underline-offset:5px;text-decoration-color:#e0a43a}
-@media(max-width:750px){
-main{width:90%}header{padding:17px 0}header img{width:130px}
-article{display:flex;flex-direction:column-reverse;justify-content:center;gap:21px;padding:26px 0 32px}
-.art{width:min(63vw,275px)}section,h1{text-align:center}h1{font-size:clamp(39px,12vw,60px)}
-h2{margin:10px 0 4px;font-size:27px}p{font-size:17px;margin:0 auto 21px}
-.meta,footer{justify-content:center}footer{font-size:14px;gap:7px 22px;padding:18px 0;text-align:center}
-.download{width:min(100%,315px)}.status{font-size:13px}}
-</style>
-</head>
-<body>
-<main>
+.status{gap:10px;font-size:15px;color:#205840}
+.status:before{content:"";width:9px;height:9px;background:#228759;box-shadow:0 0 0 5px #21825219;border-radius:50%}
+article{flex:1;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:24px 0 max(124px,18vh)}
+h1{font:900 clamp(53px,6.6vw,86px)/1.07 Georgia,serif;letter-spacing:-.05em;margin:0;text-align:right}
+h1 span{color:#238051}
+h2{font-size:clamp(28px,3vw,42px);line-height:1.55;margin:20px 0 6px}
+p{color:#385c4c;max-width:400px;font-size:19px;margin:0 0 28px}
+.download{display:inline-flex;gap:18px;justify-content:center;text-decoration:none;background:#07523c;color:white;border-radius:18px;padding:14px 30px;font-weight:bold;font-size:20px;box-shadow:0 5px #033528,0 12px 22px #09442c24;transition:background .2s,transform .2s}
+.download:hover{background:#146944;transform:translateY(-2px)}
+.download:focus-visible{outline:3px solid #0065dd;outline-offset:7px}
+.meta{gap:11px;color:#416753;font:15px Arial;margin-top:22px}
+.meta span+span{border-left:1px solid #739a8585;padding-left:11px}
+.art{position:relative;display:grid;place-items:center;aspect-ratio:1;width:min(100%,435px);justify-self:center}
+.art:before{position:absolute;content:"";width:82%;aspect-ratio:1;border-radius:50%;background:linear-gradient(#ffdf80,#fff2bf);box-shadow:0 0 0 16px #fff3bb63,0 0 0 32px #fff3bb40,0 0 85px #ffdf754d}
+.art img{position:relative;width:87%;height:auto;transform:translateY(-2%)}
+.art svg{position:absolute;width:100%;overflow:visible}
+.land{position:absolute;bottom:0;left:0;width:100%;height:clamp(215px,39vh,39vw);z-index:-1;pointer-events:none}
+footer{justify-content:space-between;color:#f7ffe8;font-size:15px;padding:17px 0;gap:12px}
+footer b{font: bold 16px Georgia;color:#e3f6c8}
+@media(max-width:760px){
+header{padding:18px 0}header img{width:132px}.status{font-size:13px}
+article{display:flex;flex-direction:column-reverse;justify-content:center;gap:12px;padding:9px 0 135px}
+.art{width:min(55vw,245px)}
+section,h1{text-align:center}h1{font-size:clamp(42px,12vw,60px)}
+h2{margin:9px 0 5px;font-size:26px}p{margin:0 auto 17px;font-size:17px;max-width:330px}
+.meta,footer{justify-content:center}.meta{margin-top:17px;font-size:14px}
+.download{width:min(100%,314px);font-size:18px;padding:13px 15px}
+footer{font-size:14px;text-align:center;padding:11px 0}footer b{display:none}
+.land{height:185px;width:160%;left:-30%}}
+</style></head>
+<body><main>
 <header><img src="family.svg" alt="D Family" width="840" height="256"><span class="status">نسخة تجريبية</span></header>
 <article>
 <section>
-<h1 dir="ltr">Spaced<em>Learn</em></h1>
+<h1 dir="ltr">D-<span>LEARN</span></h1>
 <h2>كلّ بطاقة بوقتها.</h2>
 <p>راجع بطاقاتك حتى لو انقطع الإنترنت. ولما يرجع، زامن تقدّمك وكمّل من جهازك الثاني.</p>
 <a class="download" href="https://github.com/D-Family-Git/SpacedLearn-Downloads/releases/latest/download/SpacedLearn.apk">تحميل التطبيق للأندرويد
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></svg></a>
 <div class="meta"><span dir="ltr">Android 7+</span><span dir="ltr">APK · 29 MiB</span><span dir="ltr">v1.0.0</span></div>
 </section>
-<div class="art">
-<div class="sun"><img src="SpacedLearn.png" alt="شجرة SpacedLearn" width="961" height="731"></div>
-<svg viewBox="0 0 500 500" fill="none" aria-hidden="true">
-<circle cx="250" cy="250" r="205" stroke="#e0a43a" stroke-opacity=".46"/>
-<circle cx="250" cy="250" r="234" stroke="#f3f4f2" stroke-opacity=".24" stroke-dasharray="2 9"/>
-<g fill="#e0a43a"><circle cx="127" cy="86" r="7"/><circle cx="414" cy="373" r="5"/>
-<path id="star" d="M0-26Q3-3 23 0Q3 3 0 26Q-3 3-23 0Q-3-3 0-26" transform="translate(417 87)"/></g>
-<use href="#star" transform="translate(-116 331) scale(.5)" fill="#f3f4f2"/>
-<use href="#star" transform="translate(-290 320) scale(.85)" fill="#ffca32"/>
-<circle cx="46" cy="206" r="10" fill="#1c1d1b" stroke="#f4d394" stroke-width="3"/>
-<circle cx="458" cy="270" r="14" fill="#d23f36" stroke="#1c1d1b" stroke-width="5"/>
+<div class="art"><img src="D-LEARN.png" alt="شجرة D-LEARN" width="961" height="731">
+<svg viewBox="0 0 440 440" fill="none" aria-hidden="true">
+<path id="cloud" d="M0 0 Q0-15 16-14C16-41 56-46 61-19Q87-25 91 0Z" fill="#fffef6" transform="translate(-10 123)"/>
+<use href="#cloud" transform="translate(330 189) scale(.8)"/>
+<g stroke="#225944" stroke-width="3" stroke-linecap="round">
+<path d="M291 25q10-2 16 8 4-12 15-14M334 54q8-1 12 6 3-10 12-11M368 19q5 0 9 5 1-7 9-9"/>
+</g></svg></div></article>
+<svg class="land" aria-hidden="true" viewBox="0 0 1440 340" preserveAspectRatio="none">
+<defs>
+<path id="pine" d="M-4 0v-24Q-24-20-42-25L-20-54L-34-51L-15-80L-25-77L0-133L25-77L15-80L34-51L20-54L42-25Q24-20 4-24V0Z"/>
+<path id="grass" d="M0 0Q-1-18-15-28Q-4-25 3-12Q4-27 1-39Q10-29 8-11Q15-23 23-22Q14-16 10 0Z"/>
+<g id="flower"><path d="M0 1Q3 16 0 30M1 22Q-14 19-12 11Q-2 10 1 22M2 16Q7 6 15 7Q15 16 2 16" stroke="#22663d" fill="#39864c" stroke-width="2"/><path d="M0 0Q-16-2-10-9Q-6-12-2-6Q-5-17 3-15Q9-14 5-6Q16-13 15-5Q15 2 5 1Q14 9 6 11Q1 13 0 5Q-6 15-11 9Q-15 3 0 0" fill="#fffce8"/><circle r="4" fill="#ffb932"/></g>
+</defs>
+<path fill="#bdddc0" d="M0 74Q133 10 272 90T574 135Q740 92 936 127T1215 83Q1341 0 1440 30V340H0Z"/>
+<path fill="#89c498" d="M0 54Q232 98 403 157T808 160T1176 128Q1280 82 1440 91V340H0Z"/>
+<g fill="#558f70"><use href="#pine" transform="translate(11 126) scale(0.30)"/><use href="#pine" transform="translate(19 127) scale(0.42)"/><use href="#pine" transform="translate(37 131) scale(0.37)"/><use href="#pine" transform="translate(43 132) scale(0.43)"/><use href="#pine" transform="translate(55 134) scale(0.53)"/><use href="#pine" transform="translate(74 138) scale(0.46)"/><use href="#pine" transform="translate(76 138) scale(0.54)"/><use href="#pine" transform="translate(95 142) scale(0.40)"/><use href="#pine" transform="translate(108 144) scale(0.37)"/><use href="#pine" transform="translate(126 147) scale(0.28)"/><use href="#pine" transform="translate(128 148) scale(0.49)"/><use href="#pine" transform="translate(143 151) scale(0.28)"/><use href="#pine" transform="translate(157 153) scale(0.44)"/><use href="#pine" transform="translate(169 156) scale(0.19)"/><use href="#pine" transform="translate(181 158) scale(0.24)"/><use href="#pine" transform="translate(190 160) scale(0.41)"/><use href="#pine" transform="translate(212 164) scale(0.20)"/><use href="#pine" transform="translate(219 165) scale(0.40)"/><use href="#pine" transform="translate(237 169) scale(0.26)"/><use href="#pine" transform="translate(248 171) scale(0.38)"/><use href="#pine" transform="translate(257 172) scale(0.29)"/><use href="#pine" transform="translate(266 174) scale(0.25)"/><use href="#pine" transform="translate(282 177) scale(0.21)"/><use href="#pine" transform="translate(297 180) scale(0.22)"/><use href="#pine" transform="translate(316 184) scale(0.20)"/><use href="#pine" transform="translate(317 184) scale(0.29)"/><use href="#pine" transform="translate(341 188) scale(0.27)"/><use href="#pine" transform="translate(346 189) scale(0.18)"/><use href="#pine" transform="translate(365 193) scale(0.12)"/><use href="#pine" transform="translate(369 194) scale(0.19)"/><use href="#pine" transform="translate(384 196) scale(0.17)"/><use href="#pine" transform="translate(395 199) scale(0.24)"/><use href="#pine" transform="translate(412 202) scale(0.14)"/><use href="#pine" transform="translate(423 204) scale(0.12)"/><use href="#pine" transform="translate(441 207) scale(0.17)"/><use href="#pine" transform="translate(454 210) scale(0.18)"/><use href="#pine" transform="translate(464 212) scale(0.11)"/><use href="#pine" transform="translate(1435 124) scale(0.30)"/><use href="#pine" transform="translate(1423 127) scale(0.42)"/><use href="#pine" transform="translate(1404 130) scale(0.44)"/><use href="#pine" transform="translate(1401 131) scale(0.42)"/><use href="#pine" transform="translate(1385 134) scale(0.50)"/><use href="#pine" transform="translate(1366 138) scale(0.42)"/><use href="#pine" transform="translate(1356 139) scale(0.35)"/><use href="#pine" transform="translate(1348 141) scale(0.47)"/><use href="#pine" transform="translate(1329 145) scale(0.38)"/><use href="#pine" transform="translate(1314 147) scale(0.44)"/><use href="#pine" transform="translate(1305 149) scale(0.23)"/><use href="#pine" transform="translate(1289 152) scale(0.22)"/><use href="#pine" transform="translate(1286 153) scale(0.23)"/><use href="#pine" transform="translate(1273 155) scale(0.38)"/><use href="#pine" transform="translate(1256 158) scale(0.21)"/><use href="#pine" transform="translate(1247 160) scale(0.37)"/><use href="#pine" transform="translate(1233 163) scale(0.23)"/><use href="#pine" transform="translate(1214 166) scale(0.23)"/><use href="#pine" transform="translate(1211 167) scale(0.29)"/><use href="#pine" transform="translate(1190 171) scale(0.16)"/><use href="#pine" transform="translate(1178 173) scale(0.19)"/><use href="#pine" transform="translate(1163 176) scale(0.24)"/><use href="#pine" transform="translate(1157 177) scale(0.21)"/><use href="#pine" transform="translate(1147 179) scale(0.15)"/><use href="#pine" transform="translate(1129 183) scale(0.23)"/><use href="#pine" transform="translate(1121 184) scale(0.15)"/><use href="#pine" transform="translate(1105 187) scale(0.28)"/><use href="#pine" transform="translate(1097 189) scale(0.23)"/><use href="#pine" transform="translate(1073 193) scale(0.16)"/><use href="#pine" transform="translate(1067 194) scale(0.19)"/><use href="#pine" transform="translate(1056 196) scale(0.11)"/><use href="#pine" transform="translate(1045 199) scale(0.23)"/><use href="#pine" transform="translate(1029 202) scale(0.21)"/><use href="#pine" transform="translate(1019 203) scale(0.19)"/><use href="#pine" transform="translate(1006 206) scale(0.13)"/><use href="#pine" transform="translate(986 210) scale(0.19)"/><use href="#pine" transform="translate(971 213) scale(0.15)"/></g>
+<path fill="#afd771" d="M0 107Q184 133 415 199Q677 256 956 174Q1248 98 1440 167V340H0Z"/>
+<path fill="#71b563" d="M0 146Q183 122 473 198T940 212Q1160 157 1440 151V340H0Z"/>
+<g fill="#337f59"><use href="#pine" transform="translate(2 190) scale(0.95)"/><use href="#pine" transform="translate(41 194) scale(0.65)"/><use href="#pine" transform="translate(61 197) scale(0.66)"/><use href="#pine" transform="translate(88 200) scale(0.90)"/><use href="#pine" transform="translate(113 203) scale(0.53)"/><use href="#pine" transform="translate(120 204) scale(0.55)"/><use href="#pine" transform="translate(156 208) scale(0.41)"/><use href="#pine" transform="translate(186 212) scale(0.74)"/><use href="#pine" transform="translate(209 215) scale(0.58)"/><use href="#pine" transform="translate(240 218) scale(0.52)"/><use href="#pine" transform="translate(250 220) scale(0.67)"/><use href="#pine" transform="translate(279 223) scale(0.50)"/><use href="#pine" transform="translate(300 226) scale(0.35)"/><use href="#pine" transform="translate(320 228) scale(0.39)"/><use href="#pine" transform="translate(357 232) scale(0.36)"/><use href="#pine" transform="translate(1433 190) scale(0.59)"/><use href="#pine" transform="translate(1397 195) scale(0.69)"/><use href="#pine" transform="translate(1383 196) scale(0.48)"/><use href="#pine" transform="translate(1351 200) scale(0.65)"/><use href="#pine" transform="translate(1337 202) scale(0.64)"/><use href="#pine" transform="translate(1313 205) scale(0.61)"/><use href="#pine" transform="translate(1288 208) scale(0.54)"/><use href="#pine" transform="translate(1252 212) scale(0.83)"/><use href="#pine" transform="translate(1235 214) scale(0.42)"/><use href="#pine" transform="translate(1219 216) scale(0.49)"/><use href="#pine" transform="translate(1177 221) scale(0.70)"/><use href="#pine" transform="translate(1172 222) scale(0.34)"/><use href="#pine" transform="translate(1129 227) scale(0.53)"/><use href="#pine" transform="translate(1115 229) scale(0.49)"/><use href="#pine" transform="translate(1089 232) scale(0.28)"/></g>
+<path fill="#46965a" d="M0 194Q230 176 503 246T1016 235Q1288 159 1440 198V340H0Z"/>
+<path fill="#ffedb9" d="M710 230C432 264 1008 253 560 326L784 326C1052 233 521 270 710 230Z"/>
+<g fill="#175c43"><use href="#pine" transform="translate(24 256) scale(0.89)"/><use href="#pine" transform="translate(36 257) scale(0.87)"/><use href="#pine" transform="translate(55 259) scale(1.02)"/><use href="#pine" transform="translate(86 262) scale(1.78)"/><use href="#pine" transform="translate(123 266) scale(1.36)"/><use href="#pine" transform="translate(158 269) scale(1.23)"/><use href="#pine" transform="translate(168 270) scale(0.88)"/><use href="#pine" transform="translate(192 273) scale(1.01)"/><use href="#pine" transform="translate(238 277) scale(1.33)"/><use href="#pine" transform="translate(1423 255) scale(1.12)"/><use href="#pine" transform="translate(1391 258) scale(1.56)"/><use href="#pine" transform="translate(1373 260) scale(1.73)"/><use href="#pine" transform="translate(1349 263) scale(1.65)"/><use href="#pine" transform="translate(1321 265) scale(1.31)"/><use href="#pine" transform="translate(1297 268) scale(0.90)"/><use href="#pine" transform="translate(1258 272) scale(1.41)"/><use href="#pine" transform="translate(1249 273) scale(0.84)"/><use href="#pine" transform="translate(1201 277) scale(1.33)"/></g>
+<path fill="#24754a" d="M0 241Q279 209 573 316L888 305Q1195 207 1440 235V340H0Z"/>
+<g fill="#195e41"><use href="#grass" transform="translate(4 279) scale(0.67)"/><use href="#grass" transform="translate(20 279) scale(0.92)"/><use href="#grass" transform="translate(36 280) scale(0.65)"/><use href="#grass" transform="translate(52 280) scale(0.93)"/><use href="#grass" transform="translate(68 281) scale(0.61)"/><use href="#grass" transform="translate(84 281) scale(0.55)"/><use href="#grass" transform="translate(100 282) scale(0.85)"/><use href="#grass" transform="translate(116 282) scale(0.94)"/><use href="#grass" transform="translate(132 283) scale(0.38)"/><use href="#grass" transform="translate(148 283) scale(0.36)"/><use href="#grass" transform="translate(164 284) scale(0.49)"/><use href="#grass" transform="translate(180 284) scale(0.35)"/><use href="#grass" transform="translate(196 285) scale(0.37)"/><use href="#grass" transform="translate(212 285) scale(0.60)"/><use href="#grass" transform="translate(228 286) scale(0.93)"/><use href="#grass" transform="translate(244 286) scale(0.82)"/><use href="#grass" transform="translate(260 287) scale(0.46)"/><use href="#grass" transform="translate(276 287) scale(0.46)"/><use href="#grass" transform="translate(292 288) scale(0.46)"/><use href="#grass" transform="translate(308 288) scale(0.85)"/><use href="#grass" transform="translate(324 289) scale(0.47)"/><use href="#grass" transform="translate(340 289) scale(0.33)"/><use href="#grass" transform="translate(356 290) scale(0.88)"/><use href="#grass" transform="translate(372 290) scale(0.85)"/><use href="#grass" transform="translate(388 291) scale(0.65)"/><use href="#grass" transform="translate(404 291) scale(0.55)"/><use href="#grass" transform="translate(420 292) scale(0.36)"/><use href="#grass" transform="translate(436 292) scale(0.58)"/><use href="#grass" transform="translate(452 293) scale(0.49)"/><use href="#grass" transform="translate(468 293) scale(0.81)"/><use href="#grass" transform="translate(484 294) scale(0.38)"/><use href="#grass" transform="translate(500 294) scale(0.84)"/><use href="#grass" transform="translate(516 295) scale(0.90)"/><use href="#grass" transform="translate(916 295) scale(0.92)"/><use href="#grass" transform="translate(932 295) scale(0.83)"/><use href="#grass" transform="translate(948 294) scale(0.32)"/><use href="#grass" transform="translate(964 294) scale(0.73)"/><use href="#grass" transform="translate(980 293) scale(0.56)"/><use href="#grass" transform="translate(996 293) scale(0.28)"/><use href="#grass" transform="translate(1012 292) scale(0.31)"/><use href="#grass" transform="translate(1028 292) scale(0.65)"/><use href="#grass" transform="translate(1044 291) scale(0.82)"/><use href="#grass" transform="translate(1060 291) scale(0.59)"/><use href="#grass" transform="translate(1076 290) scale(0.38)"/><use href="#grass" transform="translate(1092 290) scale(0.29)"/><use href="#grass" transform="translate(1108 289) scale(0.65)"/><use href="#grass" transform="translate(1124 289) scale(0.50)"/><use href="#grass" transform="translate(1140 288) scale(0.28)"/><use href="#grass" transform="translate(1156 288) scale(0.85)"/><use href="#grass" transform="translate(1172 287) scale(0.58)"/><use href="#grass" transform="translate(1188 287) scale(0.72)"/><use href="#grass" transform="translate(1204 286) scale(0.33)"/><use href="#grass" transform="translate(1220 286) scale(0.93)"/><use href="#grass" transform="translate(1236 285) scale(0.69)"/><use href="#grass" transform="translate(1252 285) scale(0.28)"/><use href="#grass" transform="translate(1268 284) scale(0.73)"/><use href="#grass" transform="translate(1284 283) scale(0.29)"/><use href="#grass" transform="translate(1300 283) scale(0.45)"/><use href="#grass" transform="translate(1316 282) scale(0.67)"/><use href="#grass" transform="translate(1332 282) scale(0.89)"/><use href="#grass" transform="translate(1348 281) scale(0.65)"/><use href="#grass" transform="translate(1364 281) scale(0.28)"/><use href="#grass" transform="translate(1380 280) scale(0.84)"/><use href="#grass" transform="translate(1396 280) scale(0.50)"/><use href="#grass" transform="translate(1412 279) scale(0.83)"/><use href="#grass" transform="translate(1428 279) scale(0.62)"/></g>
+<path fill="#134b3a" d="M0 304 Q261 278 569 308T1043 299Q1270 267 1440 298V340H0Z"/>
+<use href="#flower" transform="translate(26 247) scale(1.00)"/><use href="#flower" transform="translate(82 262) scale(0.75)"/><use href="#flower" transform="translate(115 244) scale(1.25)"/><use href="#flower" transform="translate(143 267) scale(0.60)"/><use href="#flower" transform="translate(272 264) scale(0.95)"/><use href="#flower" transform="translate(304 257) scale(1.25)"/><use href="#flower" transform="translate(422 278) scale(0.75)"/><use href="#flower" transform="translate(1048 271) scale(0.70)"/><use href="#flower" transform="translate(1145 249) scale(1.20)"/><use href="#flower" transform="translate(1184 264) scale(0.81)"/><use href="#flower" transform="translate(1312 252) scale(1.25)"/><use href="#flower" transform="translate(1360 259) scale(0.75)"/><use href="#flower" transform="translate(1405 246) scale(0.90)"/>
 </svg>
-</div>
-</article>
-<footer><span>للدخول، استخدم الحساب التجريبي اللي أعطاك ياه الفريق.</span><a href="https://github.com/D-Family-Git/SpacedLearn-Downloads/releases/latest">تفاصيل الإصدار ↗</a></footer>
-</main>
-</body>
-</html>
+<footer><span>للدخول، استخدم الحساب التجريبي اللي أعطاك ياه الفريق.</span><b dir="ltr">D Family</b></footer>
+</main></body></html>
